@@ -1,0 +1,12 @@
+{
+  "name": "airbnb_listings_demo",
+  "version": "1.0.0",
+  "description": "First 50 SF Airbnb listings loaded via fetch + await, rendered with Bootstrap 5",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["airbnb", "bootstrap", "cs5610"],
+  "author": "Aleena Sara Mathew",
+  "license": "ISC"
+}
